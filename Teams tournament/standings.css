@@ -1,0 +1,91 @@
+.add {
+    padding: 10px 16px;
+    position: absolute;
+    bottom: -62px;
+    right: 0;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .hide {
+        display: none;
+    }
+}
+
+.table thead tr th{
+    background: #35A166 !important;
+    color: white;
+}
+
+.edge1 {
+    border-radius: 8px 0 0 0;
+}
+
+.edge2 {
+    border-radius: 0 8px 0 0;
+}
+
+tbody tr:last-child td:first-child {
+    position: relative;
+}
+
+tbody tr td:first-child {
+    position: relative;
+}
+
+tbody tr:first-child td:first-child::after, tbody tr:nth-child(2) td:first-child::after {
+    content: "";
+    position: absolute;
+    background-color: rgb(8, 132, 185);
+    width: 4px;
+    height: 100%;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 0 4px 4px 0;
+}
+
+tbody tr:nth-child(3) td:first-child::after {
+    content: "";
+    position: absolute;
+    background-color: rgb(215, 138, 79);
+    width: 4px;
+    height: 100%;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 0 4px 4px 0;
+}
+
+
+tbody tr:last-child td:first-child::after {
+    content: "";
+    position: absolute;
+    background-color: rgb(215, 79, 79);
+    width: 4px;
+    height: 100%;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 0 4px 4px 0;
+}
+
+.blue, .orange, .red {
+    width: 12px;
+    height: 12px;
+}
+
+.blue {
+    background-color: rgb(8, 132, 185);
+}
+
+.orange {
+    background-color: rgb(215, 138, 79);
+}
+
+.red {
+    background-color: rgb(215, 79, 79);
+}

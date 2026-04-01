@@ -1,0 +1,21 @@
+input {
+    width: 56px !important;
+}
+
+.card {
+    background: #35A166 !important;
+    background: linear-gradient(90deg, rgba(53, 161, 102, 1) 0%, rgba(0, 167, 75, 1) 58%) !important;
+}
+
+.add {
+    bottom: 18px;
+    right: 18px;
+}
+
+.con {
+    background-color: rgb(237, 237, 237);
+}
+
+.card-header {
+    border-radius: 8px 8px 0 0 !important;
+}

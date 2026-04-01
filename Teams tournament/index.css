@@ -1,0 +1,53 @@
+.card-header {
+    background: #35A166;
+    background: linear-gradient(90deg, rgba(53, 161, 102, 1) 0%, rgba(0, 167, 75, 1) 58%, rgba(42, 123, 155, 1) 100%);
+}
+
+.carousel, .carousel-inner, .carousel-item {
+    max-height: 886px;
+}
+
+.score {
+    width: 4%;
+}
+
+.date {
+    font-size: 10px;
+}
+
+.team-image {
+    width: 30px;
+}
+
+@media (max-width: 968px) {
+    .score {
+    width: 10%;
+    }
+}
+
+@media (max-width: 768px) {
+    .score {
+        width: 12%;
+    }
+}
+
+.navbar-toggler-icon {
+    border: none;
+    color: #35A166 !important;
+}
+
+.recent {
+    font-size: 14px;
+    padding: 12px;
+    border-radius: 120px;
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7.8px);
+    -webkit-backdrop-filter: blur(7.8px);
+}
+
+footer {
+    position: absolute;
+    bottom: -156px;
+    width: 100%;
+}
